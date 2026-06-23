@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>EMI Calculator</h1>
+
+        <label>Loan Amount (₹)</label>
+        <input type="number" id="loanAmount" placeholder="Enter loan amount">
+
+        <label>Interest Rate (%)</label>
+        <input type="number" id="interestRate" placeholder="Enter annual interest rate">
+
+        <label>Loan Tenure (Years)</label>
+        <input type="number" id="loanTenure" placeholder="Enter loan tenure">
+
+        <button onclick="calculateEMI()">Calculate EMI</button>
+
+        <div id="result">
+            <h3>Results</h3>
+            <p id="emi"></p>
+            <p id="interest"></p>
+            <p id="total"></p>
+        </div>
+
+        <hr>
+
+        <h3>Pagadala Vijaya Tejaswini </h3>
+        <p>tejaswinipagadala.04@gmail.com</p>
+
+        <a href="https://digitalheroesco.com" target="_blank">
+            <button>Built for Digital Heroes</button>
+        </a>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
